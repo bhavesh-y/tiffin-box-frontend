@@ -27,7 +27,7 @@ Netlify will automatically detect `netlify.toml`:
 
 ### Step 3: Environment Variables (Optional)
 Under **Site configuration** > **Environment variables**, you can set:
-- **`VITE_API_URL`**: `https://tiffin-box-backend-9kwi.onrender.com`
+- **`VITE_API_URL`**: `https://tiffin-box-backend-1.onrender.com`
 
 *(If not set, the app defaults to your live Render backend in production automatically).*
 
