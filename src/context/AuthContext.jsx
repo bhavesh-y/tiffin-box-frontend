@@ -30,7 +30,7 @@ export function AuthProvider({ children }) {
   };
 
   // In production (Netlify), default to your live Render backend unless overridden by VITE_API_URL
-  const PROD_BACKEND_URL = "https://tiffin-box-backend-1.onrender.com";
+  const PROD_BACKEND_URL = "";
   const API_ROOT = (
     import.meta.env.VITE_API_URL ||
     (import.meta.env.PROD ? PROD_BACKEND_URL : "")
